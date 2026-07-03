@@ -1,0 +1,17 @@
+.ipynb_checkpoints/
+__pycache__/
+.pytest_cache/
+.DS_Store
+Thumbs.db
+*.pyc
+*.pyo
+*.pyd
+~$*
+reports.zip
+*.docx
+
+# Generated notebook and model artifacts
+lenet5_architecture.png
+models/*.h5
+models/*.keras
+data/*.npy
