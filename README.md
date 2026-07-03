@@ -20,4 +20,4 @@ pip install -r requirements.txt
 
 ## Data and Outputs
 
-The repository includes Fashion-MNIST source files and derived arrays used by the notebooks.
+The repository includes Fashion-MNIST source files and derived arrays used by the notebooks.# Deep-Learning-Fashion-MNIST
